@@ -1,0 +1,22 @@
+* {
+  color: white;
+}
+body {
+  background:
+    repeating-conic-gradient(rgba(0, 0, 0, 0.5) 0% 25%, transparent 0% 50%) 50% / 100px 100px,
+    linear-gradient(black, #001d2a)
+  ;
+  background-repeat: repeat, no-repeat;
+  background-position: 50%, top left;
+  background-size: 100px 100px, cover;
+  min-height: 100vh;
+  animation: scrollBackground 20s linear infinite;
+}
+@keyframes scrollBackground {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: -100% -100%;
+  }
+}
