@@ -12,9 +12,15 @@
       <div class="w3-panel w3-border-left">ⓘ Note: You can still access them via github.</div>
       <br>
       <div class="w3-container w3-border">
-        <p>There will be more pages here.</p>
+        <img src="assets/Screenshot_20260624-111728_Acode.png" width="100" class="lostpage" title="Unused 404 page"
       </div>
     </div>
     <p style="margin-left: 16px; position: absolute; bottom: 0px;">Made using W3.css</p>
+    <script>
+      const lostpages = document.querySelector('.lostpage')
+      lostpages.addEventListener('mouseover', () => {
+        alert(lostpages.getAttribute("title"))
+      })
+    </script>
   </body>
 </html>
